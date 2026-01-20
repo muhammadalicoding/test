@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #F7F7FE;
+  width: 100%;
+  max-width: 1440px;
+  padding: 71px;
+  gap: 65px;
+}
+
+.title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  opacity: 50%;
+}
+
+.toggle {
+  width: 239px;
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.checked {
+  width: 56px;
+  height: 32px;
+  margin-top: -7px;
+  cursor: pointer;
+}
+
+.checked_box {
+  display: flex;
+  gap: 15px;
+}
+
+.label {
+  opacity: 50% ;
+}
+
+.cards {
+  display: flex;
+  gap: 1px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 350px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 30px;
+  font-family: "Montserrat", sans-serif;
+  background: #FFF;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.memory ul li {
+  list-style: none;
+}
+
+.dollar_logo {
+  font-size: 40px;
+}
+
+.price h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 72px;
+  color: #4A4D60;
+}
+
+.card b {
+  font-size: 18px;
+  color: #6E728E;
+}
+
+.memory ul {
+  width: 288px;
+  display: flex;
+  flex-direction: column;
+}
+
+.memory ul li {
+  font-size: 15px;
+  font-weight: 700;
+  color: #6E728E;
+  letter-spacing: 0px;
+  padding: 10px 0 10px 0;
+  border-top: 0.5px solid    #6E728E;
+}
+
+.memory ul li:nth-child(3) {
+  border-bottom: 0.5px solid #6E728E;
+}
+
+.btn {
+  width: 288px;
+  height: 44px;
+  font-size: 13px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: 1.39px;
+  background: linear-gradient(to bottom, #A2A7F0,#696EDD);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  margin-top: 32px;
+}
+
+.card:hover {
+  /* width: 355px; */
+  box-shadow: 0 15px 30px #A2A7F0 ;
+  z-index: 10;
+  background: linear-gradient(135deg,#A2A7F0,#696EDD );
+  transform: scale(1.05); 
+}
+
+.card:hover b, .card:hover h1, .card:hover span, .card:hover li {
+  color: #fff;
+  transition: ease 0.5s;
+}
+
+.card:hover .btn {
+  background: #fff;
+  color: #696EDD ;
+  transition: ease 0.5s;
+  cursor: pointer;
+}
+
+.card:hover .memory li {
+  border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.card:hover .memory li:nth-child(3) {
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
