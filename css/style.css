@@ -56,10 +56,59 @@ body {
 .cards {
   display: flex;
   gap: 1px;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
   align-items: center;
   justify-content: center;
   width: 100%;
+}
+
+@media (max-width:900px){
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    grid-gap: 30px;
+  }
+}
+
+@media (max-width:500px){
+  .card {
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 40px 30px;
+  }
+
+  .memory ul, .btn {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .memory ul li {
+    font-size: 10px;
+  }
+
+  .body {
+    padding: 30px 15px;
+  }
+
+  .container {
+    padding: 20px 100px;
+    gap: 35px;
+  }
+  
+   .price .value {
+    font-size: 50px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .card:hover {
+    transform: scale(1.02); 
+  }
+
 }
 
 .card {
